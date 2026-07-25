@@ -1,5 +1,5 @@
 """
-# Week 2 Day 1 - Bigram Language Model
+# Chapter 1, exercise 1 — Bigram Language Model
 """
 
 import torch

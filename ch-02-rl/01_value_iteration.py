@@ -1,5 +1,5 @@
 """
-Week 3 · RL foundations — Value Iteration on FrozenLake (tabular, model-based).
+Chapter 2 · RL foundations — Value Iteration on FrozenLake (tabular, model-based).
 
 Goal: feel the Bellman optimality backup. No neural nets here — just an MDP with a
 known transition model (env.P) and a value table V[s].

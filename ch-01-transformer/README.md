@@ -4,10 +4,13 @@ Following Andrej Karpathy's *"Let's build GPT: from scratch"* and reading the
 original *Attention Is All You Need* paper. Goal: implement a decoder-only
 transformer in plain PyTorch and understand every line — because the same
 architecture (with image/state tokens instead of characters) is what powers the
-robot policies later in this ramp (ACT, π0, OpenVLA).
+robot policies later in this dependency map (ACT, π0, OpenVLA).
 
 All models are **character-level language models** trained on ~1M characters of
 Tiny Shakespeare.
+
+**Status: complete.** The staged implementations, trained-model result,
+generated sample, and causal-attention tests are committed.
 
 ## The progression
 
@@ -92,3 +95,8 @@ This is the architecture under every modern Vision-Language-Action model. Swap
 character tokens for (image patches + robot state) and the next-token objective
 for next-action, and `04_transformer.py` is structurally the backbone of ACT and
 π0. Finishing this means those policies won't be black boxes.
+
+[Previous: Chapter 0 — Foundations](../ch-00-foundations/) ·
+[Dependency map](../ROADMAP.md) ·
+[Next: Chapter 2 — RL core](../ch-02-rl/) ·
+[Third-party notices](../THIRD_PARTY_NOTICES.md)

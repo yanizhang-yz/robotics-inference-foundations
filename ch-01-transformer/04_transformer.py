@@ -1,5 +1,5 @@
 """
-Week 2 Day 5 — A Full Transformer (decoder-only GPT)
+Chapter 1, exercise 4 — A Full Transformer (decoder-only GPT)
 
 The final step of the Karpathy "Let's build GPT" build. This takes the single
 self-attention layer from 03_attention_lm.py and turns it into a real

@@ -1,7 +1,10 @@
 # Chapter 0 — Foundations
 
 PyTorch and the fundamentals, from scratch, before the transformer. The groundwork the
-[ROADMAP](../ROADMAP.md) learning track builds on.
+[dependency map](../ROADMAP.md) builds on.
+
+**Status: complete.** The three training notebooks, manual backpropagation
+implementation, and autograd gradient-check exercise are committed.
 
 | File | What |
 |------|------|
@@ -11,6 +14,10 @@ PyTorch and the fundamentals, from scratch, before the transformer. The groundwo
 | `backprop_from_scratch.py` | Backprop by hand in NumPy on a 2-layer net (spiral data) |
 | `04_autograd.py` | A tiny autograd engine — what `loss.backward()` actually does |
 
-**Why it's Chapter 0:** the ROADMAP's learning queue starts at the transformer (Ch 1).
-This is the prerequisite layer that came first — kept because the from-scratch
-backprop/autograd work is the foundation everything else stands on.
+**Why it's Chapter 0:** this is the prerequisite layer for
+[attention and transformers](../ch-01-transformer/). The from-scratch
+backpropagation and autograd work is the foundation everything else stands on.
+
+[Repository overview](../README.md) ·
+[Dependency map](../ROADMAP.md) ·
+[Next: Chapter 1 — Transformer](../ch-01-transformer/)

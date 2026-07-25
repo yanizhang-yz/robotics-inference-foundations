@@ -10,12 +10,12 @@ def test_clean_notebook_removes_outputs_counts_and_local_metadata(tmp_path):
             "cell_type": "code",
             "execution_count": 7,
             "metadata": {},
-            "outputs": [{"output_type": "stream", "text": ["/Users/name/project\n"]}],
+            "outputs": [{"output_type": "stream", "text": ["sensitive output\n"]}],
             "source": ["print('hello')\n"],
         }],
         "metadata": {
             "kernelspec": {
-                "display_name": "robotics-ramp",
+                "display_name": "robotics-inference-foundations",
                 "language": "python",
                 "name": "python3",
             },

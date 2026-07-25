@@ -1,5 +1,5 @@
 """
-Week 3 · RL foundations — REINFORCE (vanilla policy gradient) on CartPole, in PyTorch.
+Chapter 2 · RL foundations — REINFORCE (vanilla policy gradient) on CartPole, in PyTorch.
 
 Goal: feel the log-prob policy gradient — the first NN-based RL. A policy network
 outputs action probabilities; we sample, run a full episode, and push up the log-prob
