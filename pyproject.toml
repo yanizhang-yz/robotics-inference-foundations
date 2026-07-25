@@ -1,0 +1,13 @@
+[project]
+name = "robotics-inference-foundations"
+version = "0.1.0"
+description = "First-principles implementations of ML and robot-policy foundations"
+requires-python = ">=3.11"
+dependencies = [
+  "torch>=2.2",
+  "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

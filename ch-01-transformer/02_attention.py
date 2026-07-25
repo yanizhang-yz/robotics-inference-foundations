@@ -1,5 +1,5 @@
 """
-Week 2 Day 2 — Self-Attention from Scratch
+Chapter 1, exercise 2 — Self-Attention from Scratch
 Build the core operation of the transformer, one step at a time.
 """
 

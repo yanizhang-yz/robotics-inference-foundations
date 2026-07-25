@@ -1,5 +1,5 @@
 """
-Week 3 · RL foundations — Tabular Q-learning on FrozenLake (model-free).
+Chapter 2 · RL foundations — Tabular Q-learning on FrozenLake (model-free).
 
 Goal: feel the model-free TD update. No transition model now — the agent learns
 Q[s, a] purely by interacting, with ε-greedy exploration.

@@ -1,5 +1,5 @@
 """
-Week 2 Day 4 — Self-Attention Language Model
+Chapter 1, exercise 3 — Self-Attention Language Model
 
 A character-level language model with multi-head self-attention.
 Builds on top of the bigram model from 01_bigram.py.

@@ -1,41 +1,35 @@
-# Robotics Ramp
+# Robotics Inference Foundations
 
-My transition from senior software engineer (8 years) into AI-for-robotics — learned
-**depth-first** and built in public. Started **April 29, 2026**.
+First-principles implementations of the ML ideas underneath robot policies:
+backpropagation, autograd, transformers, reinforcement learning, imitation
+learning, vision-language-action models, and policy architectures.
 
-This repo is the *"understand the field from first principles"* half: **the plan and the
-study chapters.** The hands-on hardware work — milestones **M0–M4** — lives in the
-companion **`robotics-experiments`** repo.
-
-## The plan
-
-**[ROADMAP.md](ROADMAP.md) is the single source of truth.** Two tracks:
-
-- **Learning** — the chapters below, pulled depth-first, no deadlines.
-- **Shipping** — milestones M0–M4 on a rough clock, executed in `robotics-experiments`.
+This repository answers “why does the model work?” Runnable serving mechanisms
+live in `yanizhang-yz/robotics-inference-lab`; bounded experiments live in
+`yanizhang-yz/robotics-experiments`; the real-arm project lives in
+`yanizhang-yz/so-arm101-policy-platform`.
 
 ## Chapters
 
-| # | Chapter | What | Status |
-|---|---------|------|--------|
-| 0 | [Foundations](ch-00-foundations/) | PyTorch from scratch: MNIST, CNN, RNN, backprop, autograd | ✅ |
-| 1 | [Transformer](ch-01-transformer/) | Decoder-only transformer from scratch (val loss 1.49) | ✅ |
-| 2 | [RL core](ch-02-rl/) | CS224R: value iteration, Q-learning, REINFORCE | 🟡 |
-| 3 | [Bridge to robotics](ch-03-bridge-to-robotics/) | Behavior cloning, Diffusion Policy, ACT | ⬜ |
-| 4 | [VLAs](ch-04-vlas/) | Vision-Language-Action models; VLA vs world-models | ⬜ |
-| 5 | [Policy architectures](ch-05-policy-architectures/) | How the pieces fit in the LeRobot stack | ⬜ |
+Statuses describe committed artifacts, not intended work.
 
-## How I work
+| # | Chapter | Focus | Status | Evidence |
+|---|---|---|---|---|
+| 0 | [Foundations](ch-00-foundations/) | Feedforward networks, CNNs, RNNs, manual backpropagation, and autograd | **Complete** | Three training notebooks plus the backpropagation and autograd implementations are committed. |
+| 1 | [Transformer](ch-01-transformer/) | Causal attention and a decoder-only transformer from scratch | **Complete** | The four-stage implementation, causal-attention tests, validation result, and generated sample are committed. |
+| 2 | [RL core](ch-02-rl/) | Value iteration, Q-learning, and REINFORCE | **Active** | All three exercise skeletons are committed; their learner TODOs remain open. |
+| 3 | [Bridge to robotics](ch-03-bridge-to-robotics/) | Behavior cloning, Diffusion Policy, and ACT | **Planned** | Only the chapter scope is committed. |
+| 4 | [VLAs](ch-04-vlas/) | Vision-language-action models and world-model contrasts | **Planned** | Only the chapter scope is committed. |
+| 5 | [Policy architectures](ch-05-policy-architectures/) | Policy data flow and deployment concepts | **Planned** | Only the chapter scope is committed. |
 
-Build first, *then* diff against the reference implementation — that's where the
-understanding lands. Code committed in public even when ugly; failures documented
-alongside the wins.
+See the [dependency map and artifact gates](ROADMAP.md) for the order in which
+the chapters build on one another. See [third-party notices](THIRD_PARTY_NOTICES.md)
+for dataset, exercise-inspiration, and runtime-dependency attribution.
 
-## Stack
+## Running the committed checks
 
-Python 3.12 · PyTorch (MPS / Apple Silicon) · Hugging Face LeRobot · MuJoCo · Weights & Biases
+The repository targets Python 3.11 or newer.
 
----
-
-*Planning archive: the original week-by-week [CHECKLIST](archive/CHECKLIST.md) (superseded by
-the ROADMAP) and the [capstone path options](CAPSTONE_PATHS.md).*
+```bash
+python -m pytest
+```
