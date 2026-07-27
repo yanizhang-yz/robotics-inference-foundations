@@ -18,6 +18,15 @@ these exercises and the behavior-cloning work in
 [Chapter 3](../ch-03-bridge-to-robotics/) forms the next
 [artifact gate](../ROADMAP.md).
 
+## Transition Outcome
+
+This chapter builds on stateful control loops and observable feedback,
+introducing reinforcement-learning value methods and policy gradients. Its
+artifact gate is: Completed value-iteration, Q-learning, REINFORCE, and
+behavior-cloning implementations with executable checks.
+
+[Next guide milestone: M2 — Learn Robot Data and Policies with LeRobot](https://github.com/yanizhang-yz/software-to-robotics-inference/blob/main/docs/milestones/m2-lerobot-data-policies.md)
+
 [Previous: Chapter 1 — Transformer](../ch-01-transformer/) ·
 [Dependency map](../ROADMAP.md) ·
 [Next: Chapter 3 — Bridge to robotics](../ch-03-bridge-to-robotics/) ·
