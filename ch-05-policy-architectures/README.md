@@ -12,6 +12,15 @@ live in `yanizhang-yz/robotics-inference-lab`; bounded experiments live in
 `yanizhang-yz/robotics-experiments`; the real-arm project lives in
 `yanizhang-yz/so-arm101-policy-platform`.
 
+## Transition Outcome
+
+This chapter builds on end-to-end data flow, normalization, and deployment
+observability, introducing policy architecture and evaluation concepts. Its
+artifact gate is: A runnable or worked end-to-end trace through dataset
+transforms, normalization, action chunking, and policy evaluation.
+
+[Next guide milestone: M4 — Build the Robotics Inference Loop](https://github.com/yanizhang-yz/software-to-robotics-inference/blob/main/docs/milestones/m4-robotics-inference-loop.md)
+
 [Previous: Chapter 4 — VLAs](../ch-04-vlas/) ·
 [Dependency map](../ROADMAP.md) ·
 [Repository overview](../README.md)

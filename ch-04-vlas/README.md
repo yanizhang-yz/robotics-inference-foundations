@@ -14,6 +14,15 @@ live in `yanizhang-yz/robotics-inference-lab`; bounded experiments live in
 `yanizhang-yz/robotics-experiments`; the real-arm project lives in
 `yanizhang-yz/so-arm101-policy-platform`.
 
+## Transition Outcome
+
+This chapter builds on structured multimodal interfaces, introducing
+vision-language-action models that turn vision, language, and robot state into
+actions. Its artifact gate is: A worked implementation or trace showing how
+vision, language, and robot state produce actions.
+
+[Next guide milestone: M5 — Serve a Modern Language or VLA Model with SGLang](https://github.com/yanizhang-yz/software-to-robotics-inference/blob/main/docs/milestones/m5-sglang-serving.md)
+
 [Previous: Chapter 3 — Bridge to robotics](../ch-03-bridge-to-robotics/) ·
 [Dependency map](../ROADMAP.md) ·
 [Next: Chapter 5 — Policy architectures](../ch-05-policy-architectures/)

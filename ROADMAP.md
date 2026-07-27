@@ -24,6 +24,17 @@ scope notes alone do not pass a gate.
 | VLAs | [Chapter 4 — VLAs](ch-04-vlas/) | A worked implementation or trace showing how vision, language, and robot state produce actions. | Gate planned: only the chapter scope is committed. |
 | Policy deployment concepts | [Chapter 5 — Policy architectures](ch-05-policy-architectures/) | A runnable or worked end-to-end trace through dataset transforms, normalization, action chunking, and policy evaluation. | Gate planned: only the chapter scope is committed. |
 
+## Transition Guide Mapping
+
+| Chapter | Guide milestone | Observable evidence |
+|---|---|---|
+| Chapter 0 | [M0](https://github.com/yanizhang-yz/software-to-robotics-inference/blob/main/docs/milestones/m0-skill-translation.md), [M1](https://github.com/yanizhang-yz/software-to-robotics-inference/blob/main/docs/milestones/m1-model-inference.md) | Manual backward pass, autograd gradient check, runnable network exercises |
+| Chapter 1 | [M1](https://github.com/yanizhang-yz/software-to-robotics-inference/blob/main/docs/milestones/m1-model-inference.md), [M5](https://github.com/yanizhang-yz/software-to-robotics-inference/blob/main/docs/milestones/m5-sglang-serving.md) | Causal attention tests and a decoder-only transformer result |
+| Chapter 2 | [M2](https://github.com/yanizhang-yz/software-to-robotics-inference/blob/main/docs/milestones/m2-lerobot-data-policies.md) | Value iteration, Q-learning, and REINFORCE checks |
+| Chapter 3 | [M2](https://github.com/yanizhang-yz/software-to-robotics-inference/blob/main/docs/milestones/m2-lerobot-data-policies.md), [M3](https://github.com/yanizhang-yz/software-to-robotics-inference/blob/main/docs/milestones/m3-real-arm-capstone.md) | Behavior cloning, Diffusion Policy, and ACT exercises |
+| Chapter 4 | [M5](https://github.com/yanizhang-yz/software-to-robotics-inference/blob/main/docs/milestones/m5-sglang-serving.md) | Worked vision-language-action trace |
+| Chapter 5 | [M4](https://github.com/yanizhang-yz/software-to-robotics-inference/blob/main/docs/milestones/m4-robotics-inference-loop.md), [M5](https://github.com/yanizhang-yz/software-to-robotics-inference/blob/main/docs/milestones/m5-sglang-serving.md) | End-to-end policy data-flow and deployment trace |
+
 ## Repository boundary
 
 - First-principles model explanations and exercises stay in

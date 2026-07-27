@@ -4,6 +4,13 @@ First-principles implementations of the ML ideas underneath robot policies:
 backpropagation, autograd, transformers, reinforcement learning, imitation
 learning, vision-language-action models, and policy architectures.
 
+## Part of the Software-to-Robotics-Inference Path
+
+This repository owns first-principles model and policy foundations for the
+[Software-to-Robotics-Inference guide](https://github.com/yanizhang-yz/software-to-robotics-inference).
+Start with [M0 — skill translation](https://github.com/yanizhang-yz/software-to-robotics-inference/blob/main/docs/milestones/m0-skill-translation.md),
+then use the chapter mapping below to build the theory required by later artifacts.
+
 This repository answers “why does the model work?” Runnable serving mechanisms
 live in `yanizhang-yz/robotics-inference-lab`; bounded experiments live in
 `yanizhang-yz/robotics-experiments`; the real-arm project lives in

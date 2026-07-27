@@ -96,6 +96,15 @@ character tokens for (image patches + robot state) and the next-token objective
 for next-action, and `04_transformer.py` is structurally the backbone of ACT and
 π0. Finishing this means those policies won't be black boxes.
 
+## Transition Outcome
+
+This chapter builds on composing tested modules behind clear interfaces,
+introducing causal self-attention and a decoder-only transformer. Its artifact
+gate is: A causal self-attention implementation and a trained decoder-only
+transformer with a recorded result.
+
+[Next guide milestone: M5 — Serve a Modern Language or VLA Model with SGLang](https://github.com/yanizhang-yz/software-to-robotics-inference/blob/main/docs/milestones/m5-sglang-serving.md)
+
 [Previous: Chapter 0 — Foundations](../ch-00-foundations/) ·
 [Dependency map](../ROADMAP.md) ·
 [Next: Chapter 2 — RL core](../ch-02-rl/) ·
